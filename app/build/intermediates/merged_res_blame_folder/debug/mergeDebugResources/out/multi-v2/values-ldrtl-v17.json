@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.contestpredictor.android.app-mergeDebugResources-46:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\varia\\.gradle\\caches\\9.2.1\\transforms\\0c7f60abc0ff98d8a3b668c8edbd4a88\\workspace\\transformed\\material-1.11.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,191",
+                        "endColumns": "135,140",
+                        "endOffsets": "186,327"
+                    }
+                }
+            ]
+        }
+    ]
+}

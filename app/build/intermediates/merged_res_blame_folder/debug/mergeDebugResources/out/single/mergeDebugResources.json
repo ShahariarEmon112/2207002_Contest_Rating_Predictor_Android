@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_create_contest.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_create_contest.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_leaderboard_contest_new.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_leaderboard_contest_new.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_user_leaderboard.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_user_leaderboard.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_leaderboard_contest.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_leaderboard_contest.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_register.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_registered_user.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_registered_user.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_admin_login.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_dialog_add_standing.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/dialog_add_standing.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_profile.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_contest.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_contest.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_leaderboard_entry_new.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_leaderboard_entry_new.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_manage_leaderboard.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_manage_leaderboard.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_rating_predictor.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_rating_predictor.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_login.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_dialog_create_leaderboard_contest.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/dialog_create_leaderboard_contest.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_contestant.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_contestant.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_admin_registration.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_admin_registration.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_manage_contests.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_manage_contests.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_leaderboard_entry.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_leaderboard_entry.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_item_combined_leaderboard.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/item_combined_leaderboard.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_admin_dashboard.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.contestpredictor.android.app-debug-48:/layout_activity_contest_search.xml.flat",
+        "source": "com.contestpredictor.android.app-main-50:/layout/activity_contest_search.xml"
+    }
+]

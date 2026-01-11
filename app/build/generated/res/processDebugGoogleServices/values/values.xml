@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">434273138904</string>
+    <string name="google_api_key" translatable="false">AIzaSyC1if0ytYDJzFyXkeNG07d79KIpcVLVL7E</string>
+    <string name="google_app_id" translatable="false">1:434273138904:android:b2fb90e71822c26aa43fad</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC1if0ytYDJzFyXkeNG07d79KIpcVLVL7E</string>
+    <string name="google_storage_bucket" translatable="false">contest-rating-app.firebasestorage.app</string>
+    <string name="project_id" translatable="false">contest-rating-app</string>
+</resources>

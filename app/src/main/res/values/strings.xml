@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contest Rating Predictor</string>
+    <string name="fetch_contestants">Fetch Contestants</string>
+    <string name="predict_ratings">Predict Ratings</string>
+    <string name="clear_data">Clear</string>
+    <string name="limit_hint">Number of contestants (1-1000)</string>
+    <string name="status_ready">Ready</string>
+    <string name="fetching_contestants">Fetching contestants from Codeforces API...</string>
+</resources>
